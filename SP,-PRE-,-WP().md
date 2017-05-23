@@ -27,6 +27,6 @@ P = pre(Q, havoc(x)) represents a set of states, such that for all the states st
 
 
 > Resources: <br />
-> https://mail.google.com/mail/u/0/#inbox/15c32dc63a185bfc  <br />
-> https://mail.google.com/mail/u/0/#search/heizmann%40informatik.uni-freiburg.de/15a49805b4c76d46 <br />
+> [Private Link](https://mail.google.com/mail/u/0/#inbox/15c32dc63a185bfc)  <br />
+> [Private Link](https://mail.google.com/mail/u/0/#search/heizmann%40informatik.uni-freiburg.de/15a49805b4c76d46) <br />
 > https://github.com/numairmansur/Error-Localization/wiki/Weakest-Precondition-operator-WP()
