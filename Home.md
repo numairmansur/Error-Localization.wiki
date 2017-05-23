@@ -3,3 +3,4 @@ Here are mentioned some of the basic and advanced definitions we need. <br />
 [Old Definition of Relevancy of x:=t](https://github.com/numairmansur/Error-Localization/wiki/Restrictiveness-and-Relevancy-(x:=t)-%5BDiscarded%5D)
 ## Related Work
 [Error Invariants](https://github.com/numairmansur/Error-Localization/wiki/Error-Invariants-Paper)
+[wp(), pre(), sp()](https://github.com/numairmansur/Error-Localization/wiki/SP,-PRE-,-WP())
