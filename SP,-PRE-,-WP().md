@@ -16,6 +16,9 @@ here
 ```
 I have a suspiscion that wp() and pre() for the assignment statement x:=t is the same.
 
+### pre()
+??
+
 ## Havoc Statement `havoc(x)`
 ### WP()
 P = WP(Q, havoc(x)) represents a set of states, such that for all the for all st in P, all the translations end up in Q.
