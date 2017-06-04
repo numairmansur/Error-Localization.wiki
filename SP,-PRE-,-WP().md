@@ -16,7 +16,7 @@ here
 ```
 I have a suspiscion that wp() and pre() for the assignment statement x:=t is the same.
 
-### pre()
+### SP()
 ??
 
 ## Havoc Statement `havoc(x)`
