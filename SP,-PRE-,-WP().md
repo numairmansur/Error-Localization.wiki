@@ -17,7 +17,7 @@ here
 I have a suspiscion that wp() and pre() for the assignment statement x:=t is the same.
 
 ### SP()
-??
+Q :== SP(P; x:=t) is the set of all the states such that if we start from P we end up in some state in Q.
 
 ## Havoc Statement `havoc(x)`
 ### WP()
