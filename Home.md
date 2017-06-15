@@ -5,3 +5,5 @@ Here are mentioned some of the basic and advanced definitions we need. <br />
 [wp(), pre(), sp()](https://github.com/numairmansur/Error-Localization/wiki/SP,-PRE-,-WP()) <br />
 ## Related Work
 [Error Invariants](https://github.com/numairmansur/Error-Localization/wiki/Error-Invariants-Paper)
+## Previous definitions
+Definition as of [June 10](http://numairmansur.github.io/Error-Localization/temporary/june10/temporary.pdf)
