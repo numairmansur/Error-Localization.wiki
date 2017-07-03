@@ -4,7 +4,7 @@ Here are mentioned some of the basic and advanced definitions we need. <br />
 [New Definition of Relevancy of x:=t](https://github.com/numairmansur/Error-Localization/wiki/new-definition-of-Relevancy) <br />
 [wp(), pre(), sp()](https://github.com/numairmansur/Error-Localization/wiki/SP,-PRE-,-WP()) <br />
 [Feasibility of a Trace](https://github.com/numairmansur/Error-Localization/wiki/Feasibility-of-a-trace)<br />
- 
+[Weakness to our approach](https://github.com/numairmansur/Error-Localization/wiki/Weakness-of-our-approach)
 
 ## Related Work
 [Error Invariants](https://github.com/numairmansur/Error-Localization/wiki/Error-Invariants-Paper)
